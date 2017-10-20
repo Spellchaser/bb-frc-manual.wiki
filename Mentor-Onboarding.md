@@ -13,7 +13,9 @@ Coaches from respective high school teams who may (benefit of doubt) end up soci
 Approximately 8-10 team's worth of kids from various school in the 5 boroughs, a team being maybe 5 kids. The kids will be of varying skill sets/levels and can span all four years of study. Traditionally, a majority of students will NOT have any experience in robotics and are not necessarily interested in engineering! So don't feel as if you can't help if as a mentor, you do not have experience with robotics.
 
 ## What's expected of you:
-**Give us your information!** Fill out a survey about yourself and send it to Becca! [Sample here](https://github.com/Spellchaser/bb-frc-manual/wiki/Sample-Mentor-Information) ... also hopefully the website will work after I work on it so you might be able to enter it on the web in the future.
+**Give us your information!** Fill out a survey about yourself and send it to Becca! 
+
+[Sample here](https://github.com/Spellchaser/bb-frc-manual/wiki/Sample-Mentor-Information) ... also hopefully the website will work after I work on it so you might be able to enter it on the web in the future.
 
 Unlike students, it's assumed that you will have a much higher level of confidence, self-assurance, and social skills. This enables you to be role models, advocates of Bloomberg and engineering, and people to bounce ideas off of. This should be fun for you as well! 
 
@@ -33,6 +35,14 @@ Unlike students, it's assumed that you will have a much higher level of confiden
 * be someone students can bounce ideas off of 
 * break up students so there are mixed teams (for first day, when making teams)
 * Go over the [mentor manual](https://github.com/Spellchaser/bb-frc-manual/wiki/Mentor-Manual) (pls i wrote it just for you)
+
+## Structure of Event
+
+Every team should have a mentor that sticks with them throughout the day. 
+
+Any free-floating mentors can man special technical booths. After introduction and general training, we hope to have stations where people can go if they have a question about for example motors or batteries or good design practices. These depend on your skill set and number of mentors we have.
+
+Experienced mentors will be free-floating/be stationed at a general help desk for everyone to access.
 
 ## Schedule
 *[Event Schedule can be found here!](https://github.com/Spellchaser/bb-frc-manual/wiki/Schedule)*
