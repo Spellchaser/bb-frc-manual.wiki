@@ -1,10 +1,15 @@
-Welcome to the bb-frc-manual wiki!
+# Welcome to the bb-frc-manual wiki!
 
 The FIRST Robotics Competition (FRC) organizes robotics competitions for students from K-12. It also provides the framework and connections to mentor students, foster their STEM skills, and build a community.
 ***
 
+## Links:
+* [Mentors Getting Started Guide](https://github.com/Spellchaser/bb-frc-manual/wiki/Mentor-Onboarding)
+* [Schedule](https://github.com/Spellchaser/bb-frc-manual/wiki/Schedule)
+* [Parts List](https://github.com/Spellchaser/bb-frc-manual/wiki/General-Parts-List)
+* [FAQ (what to expect)](https://github.com/Spellchaser/bb-frc-manual/wiki/FAQ)
 
-A FRC team has four basic subteams:
+## A FRC team has four basic subteams:
 * Engineering
   * Mechanical
   * Electrical
