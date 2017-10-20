@@ -23,3 +23,5 @@ Tape
 Scissors
 
 Small screwdriver
+
+We'll have extras of stuff up on stage/at a booth of sorts.
