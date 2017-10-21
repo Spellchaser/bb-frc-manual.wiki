@@ -6,20 +6,9 @@ Since the aim of the workshops is to equip the students with knowledge/skills fo
 
 9:00 AM: Mentors arrive, fill out their skills/bio and pull picture for mentors page
 
-* Help with any last minute logistics
-* Familiarize with materials at table + testing
-* Grab breakfast!
-
-10:00-10:30: Students arrive 
-* Check in 
-* Team assignment + table given
-* Grab breakfast
-* *Mentors posted at their tables and welcome students as they arrive*
+10:00-10:30: Students arrive - Check in (team assignment/table given), grab breakfast
 
 10:30-11:00: Intro + Overview 
-* Bloomberg Startup Overview (Becca)
-* FIRST Robotics Overview (Joe/Derek)
-* Safety Lesson (Derek)
 
 11:00-12:00: Building / booth intros and rotations
 
@@ -33,7 +22,6 @@ Since the aim of the workshops is to equip the students with knowledge/skills fo
 2:15-2:50: Brainstorming session, plan schedule, and continue building
 
 2:50-3:00: Wrap Up and suggest Strategy Freeze 
-* Bins provided for each team with materials
 
 ## November 4: 
 #### Session Focus: Simulate Build Season

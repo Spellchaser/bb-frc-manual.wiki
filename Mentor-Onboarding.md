@@ -34,7 +34,6 @@ Unlike students, it's assumed that you will have a much higher level of confiden
 * help students debug and write code (if applicable)
 * be someone students can bounce ideas off of 
 * break up students so there are mixed teams (for first day, when making teams)
-* keep a record of questions asked (so we can improve this document!)
 * Go over the [mentor manual](https://github.com/Spellchaser/bb-frc-manual/wiki/Mentor-Manual) (pls i wrote it just for you)
 
 ## Structure of Event
