@@ -6,14 +6,24 @@ Each workshop robot is controlled by a Raspberry Pi and robot control board. Thi
 Each robot broadcasts a private wireless network that allows users to connect to the robot and interact with it.
 The system is designed to be powered off 4 AA batteries.
 
+### Good Practices
+Keep only three batteries in the holder when not in use. This avoids the red and black wires crossing which is **very bad**
+![](https://raw.githubusercontent.com/Spellchaser/bb-frc-manual/master/images/IMG_20171020_165816.jpg)
+
 ### Basic Wiring
 The bare minimum configuration for the robot is the Raspberry Pi + Controller board, and a 4x AA battery pack. The battery pack provides power for the motors and the electronics. The battery pack should be connected to the
 screw terminals marked PWR (red wire) and GND (black wire).
 
+THIS IS A CHEAT SHEET. Students should have access to the datasheets and learn how to read them to figure out what ports to connect to!
+![Lefty Loosy Righty Tighty](https://raw.githubusercontent.com/Spellchaser/bb-frc-manual/master/images/IMG_20171020_165859.jpg)
+![Power connected properly](https://raw.githubusercontent.com/Spellchaser/bb-frc-manual/master/images/IMG_20171020_170007.jpg)
 Up to 2 motors can be connected to the robot, and these can be wired up to the ports marked M1 and M2.
+![Motors Wired Up](https://raw.githubusercontent.com/Spellchaser/bb-frc-manual/master/images/IMG_20171020_175208.jpg)
 
 ### Power
 The robot control board has a small slide switch next to the micro USB port. Slide the switch AWAY from the USB port to turn the robot on. A blue LED will come on indicating that the board is powered correctly.
+![](https://raw.githubusercontent.com/Spellchaser/bb-frc-manual/master/images/received_10213037971177509.jpeg)
+![](https://raw.githubusercontent.com/Spellchaser/bb-frc-manual/master/images/IMG_20171020_170035.jpg)
 
 ### Connecting to the robot
 
@@ -56,6 +66,9 @@ Any output from the robot (via `System.out.println`) will automatically appear i
 ### Using a joystick/gamepad
 If you want to use a joystick, make sure the IDE is in focus before you plug it in. Once plugged in, press a button or move a stick around to make sure Chrome detects it. If all goes well, the Gamepad Conencted message should
 appear on the bottom, in green.
+
+Also make sure it's turned on!
+https://raw.githubusercontent.com/Spellchaser/bb-frc-manual/master/images/received_10213037973097557.jpeg
 
 ### Some guidance for new mentors
 The robot code is based off wpilib, and a good reference is https://wpilib.screenstepslive.com/s/currentCS/m/java As a note, we use the SampleRobot template.
